@@ -20,8 +20,8 @@ Xware Desktop的目标是提供与Windows平台上迅雷相当的功能。你可
 
 ### 软件：
 * Linux x86/x64
-* Python3 >= 3.3
-* Py3.PyQt5 >= 5.0
+* Python3 >= 3.4
+* Py3.PyQt5 >= 5.2
 
 详细的软件依赖参见发行版的打包文件。
 
