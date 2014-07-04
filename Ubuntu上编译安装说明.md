@@ -1,4 +1,4 @@
-本页介绍如何在Ubuntu 13.10及以上的系统上手动编译安装Xware Desktop。
+本页介绍如何在Ubuntu 14.04及以上的系统上手动编译安装Xware Desktop。
 
 > 由于迅雷官方没有发布64位版的xware，Xware Desktop的作者无法提供PPA。
 

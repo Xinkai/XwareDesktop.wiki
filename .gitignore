@@ -1,0 +1,9 @@
+# IDE
+.cproject
+.project
+.idea/
+
+# OS
+Thumbs.db
+desktop.ini
+.DS_Store
