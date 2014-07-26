@@ -25,17 +25,23 @@
 
 1. **安装必备的软件**。
 
-    `sudo apt-get install git build-essential devscripts`
+    ```bash
+    sudo apt-get install git build-essential devscripts
+    ```
 
 2. **下载源代码**。
 
-    `git clone git://github.com/Xinkai/XwareDesktop.git`
+    ```bash
+    git clone git://github.com/Xinkai/XwareDesktop.git
+    ```
 
     这会在当前目录下生成一个名为`XwareDesktop`的子目录。
 
 3. **切换到源代码目录`XwareDesktop`**。
 
-    `cd XwareDesktop`
+    ```bash
+    cd XwareDesktop
+    ```
 
 
 打包
@@ -45,17 +51,23 @@
 
 1. **列出缺失的编译依赖**。
 
-    `dpkg-checkbuilddeps`。
+    ```bash
+    dpkg-checkbuilddeps
+    ```
 
     如果没有列出任何东西，跳过步骤2。
 
 2. **安装缺失的编译依赖**。
 
-    `sudo apt-get install <复制粘贴:上一步列出的缺失的编译依赖>`
+    ```bash
+    sudo apt-get install <复制粘贴:上一步列出的缺失的编译依赖>
+    ```
 
 3. **制作安装包**。
 
-    `dpkg-buildpackage`
+    ```bash
+    dpkg-buildpackage
+    ```
 
 
 安装
@@ -72,7 +84,9 @@
 
 1. **同步源代码**。
 
-    `git pull`
+    ```bash
+    git pull
+    ```
 
 2. 见`打包`章节。
 
