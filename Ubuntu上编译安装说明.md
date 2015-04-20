@@ -68,13 +68,30 @@
     ```bash
     dpkg-buildpackage
     ```
+    注意到作用使用了gcc-4.9的一个编译选项-fstack-protector-strong，如果你的gcc没有这个选项，那么要做如下改动：
 
+    ```bash
+    diff --git a/src/frontend/Extensions/Makefile b/src/frontend/Extensions/Makefile
+    index f5f8a45..e3d9c2a 100644
+    --- a/src/frontend/Extensions/Makefile
+    +++ b/src/frontend/Extensions/Makefile
+    @@ -5,7 +5,7 @@ libDBusTypes.so: src/DBusTypes.cpp src/DBusTypes.hpp src/Extensions.pro
+            cp src/build/libDBusTypes.so* ./
+     
+     DBusTypes.so: libDBusTypes.so
+    -       cd sip && ./configure.py && make
+    +       cd sip && ./configure.py && sed -i 's/-fstack-protector-strong//g' Makefile && make
+            cp sip/DBusTypes.so ./
+     
+     clean:
+    ```
 
 安装
 ---
 
-回到图形化界面，在XwareDesktop的源代码目录的上级目录，你应该能找到名为`xware-desktop_??????.deb`的安装包文件，
-双击它，按提示安装。
+在XwareDesktop的源代码目录的上级目录，你应该能找到名为`xware-desktop_??????.deb`的安装包文件，
+
+注意，解决了编译依赖之后并不代表解决了运行依赖，此时你仍然可能有依赖没有装，所以不建议直接dpkg -i `xware-desktop_xxx.deb`，`gdebi`可以解决这个问题，建议用`sudo gdebi xware-desktop_xxx.deb`来安装
 
 
 升级
