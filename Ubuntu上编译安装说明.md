@@ -43,6 +43,13 @@
     cd XwareDesktop
     ```
 
+从源代码编译
+----
+```
+sudo apt-get install -y python3 pyqt5-dev-tools coffeescript chrpath python3-pyqt5 python3-pyqt5.qtwebkit python3-pyqt5.qtmultimedia python3-tk python3-pyinotify libcap2-bin findutils sed qtbase5-dev sip-dev pyqt5-dev
+env QT_SELECT=5 make
+sudo make install
+```
 
 打包
 ----
